@@ -1,0 +1,128 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+venv.bak/
+
+# Pip
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Testing / coverage
+.pytest_cache/
+.mypy_cache/
+coverage.xml
+htmlcov/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Data and large binary artifacts (ignore raw and processed dataset blobs)
+data/raw/
+data/processed/
+
+# Binary numpy / joblib artifacts
+*.npz
+*.npy
+*.joblib
+
+# Databases
+*.sqlite3
+
+# Optional: uncomment to ignore any JSON metadata if you prefer
+#*.json
+
+# Notebook outputs and checkpoints
+.ipynb_checkpoints/
+# Ignore notebook output files (images, html, slides etc.)
+**/figures/
+*.html
+*.pdf
+
+# Report figures and large generated assets
+reports/figures/
+reports/*.html
+reports/*.pdf
+
+# Model artifacts / weights
+*.pth
+*.pt
+*.h5
+*.ckpt
+saved_model/
+
+# Large archives
+*.tar
+*.tar.gz
+*.zip
+*.tgz
+
+# Environment / secrets
+.env
+.env.*
+secrets.yml
+credentials
+*.pem
+
+# Cloud / credentials
+.aws/
+.azure/
+
+# Node / frontend
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# System backups and temp files
+*.bak
+*.tmp
+*.swp
+
+# compiled extensions
+*.so
+*.dll
+*.exe
+
+# IDE project files
+/.idea/
+/.vscode/
+
+# Git LFS pointer file patterns (if you use LFS for large files)
+#*.psd
+
+# Ensure we don't accidentally ignore small text artifacts needed in repo
+!README.md
+!requirements.txt

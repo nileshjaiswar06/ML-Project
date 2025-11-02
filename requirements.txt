@@ -1,0 +1,13 @@
+
+numpy>=1.23
+pandas>=1.5
+scikit-learn>=1.1
+scipy
+matplotlib
+seaborn
+# scikit-surprise removed: requires C build tools on Windows. We'll use scikit-learn and scipy alternatives.
+streamlit
+requests
+joblib
+jupyter
+plotly
